@@ -1,20 +1,20 @@
 {
-  "name": "ipyfilechooser",
-  "package": "ipyfilechooser",
-  "version": "1.0.0",
-  "title": "مكتبة ipyfilechooser — مكتبة ipyfilechooser للغة APL للغة APL",
-  "description": "مكتبة ipyfilechooser للغة APL. كلمات عربية للغة APL تلف حزمة ipyfilechooser.",
-  "entry": "ipyfilechooser_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ipyfilechooser"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ipyfilechooser"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ipyfilechooser"
+ "name": "ipyfilechooser",
+ "package": "ipyfilechooser",
+ "version": "1.0.0",
+ "title": "مكتبة ipyfilechooser للغة APL",
+ "description": "مكتبة ipyfilechooser للغة APL. كلمات عربية للغة APL تلف حزمة ipyfilechooser.",
+ "entry": "ipyfilechooser_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ipyfilechooser"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ipyfilechooser"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ipyfilechooser"
 }
