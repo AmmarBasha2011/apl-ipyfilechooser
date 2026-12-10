@@ -3,7 +3,7 @@
  "package": "ipyfilechooser",
  "version": "1.0.0",
  "title": "مكتبة ipyfilechooser للغة APL",
- "description": "مكتبة ipyfilechooser للغة APL. كلمات عربية للغة APL تلف حزمة ipyfilechooser.",
+ "description": "اختيار الملفات داخل Jupyter بأسماء عربية: تسجيل الاستدعاءات وقيم الاختيار.",
  "entry": "ipyfilechooser_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
